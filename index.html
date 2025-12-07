@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Labb 2 - Grupp 19</title>
+    
+    <style>
+        /* Här börjar stylingen för att likna bilden */
+        body {
+            background-color: #2c3e50; /* Den mörkblå bakgrunden */
+            color: #333;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        h1 {
+            color: white; /* Vit text på rubriken */
+            margin-bottom: 20px;
+        }
+
+        /* Den vita boxen som håller innehållet */
+        .container {
+            background-color: #ecf0f1; /* Ljusgrå bakgrund */
+            padding: 30px;
+            border-radius: 8px; /* Rundade hörn */
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3); /* Skugga bakom boxen */
+            width: 450px;
+        }
+
+        /* Styla etiketterna (Färg, Innehåll etc) */
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        /* Styla textrutorna */
+        .textfield {
+            width: 95%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #bdc3c7;
+            border-radius: 4px;
+        }
+
+        /* Justering för checkboxen så den hamnar bredvid texten */
+        .checkbox-container {
+            margin-bottom: 15px;
+        }
+        
+        input[type="checkbox"] {
+            transform: scale(1.2); /* Gör checkboxen lite större */
+        }
+
+        /* Styla knappen */
+        button {
+            background-color: #e0e0e0;
+            border: 1px solid #999;
+            padding: 5px 15px;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        button:hover {
+            background-color: #d0d0d0;
+        }
+
+        /* Styla rutan längst ner där texten hamnar */
+        #displayBox {
+            border: 1px solid #7f8c8d;
+            padding: 10px;
+            min-height: 40px;
+            background-color: #fff;
+            display: flex;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Labb 2 - Grupp 19</h1>
+
+    <div class="container">
+        
+        <label for="color">Färg</label>
+        <input type="text" name="color" id="color" class="textfield">
+        
+        <label for="content">Innehåll</label>
+        <input type="text" name="content" id="content" class="textfield">
+        
+        <div class="checkbox-container">
+            <label for="divStyle" style="display:inline;">Stil på box</label>
+            <input type="checkbox" name="divStyle" id="divStyle" class="checkbox">
+        </div>
+
+        <button id="actionBtn">Ta bort</button>
+
+        <div id="displayBox">Div som egentligen ska vara tom</div> 
+    
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
